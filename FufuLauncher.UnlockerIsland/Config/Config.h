@@ -59,7 +59,7 @@ struct ModConfig
 
     bool enable_custom_title = false;
 
-    std::string custom_title_text = "原神";
+    std::string custom_title_text = "\xE5\x8E\x9F\xE7\xA5\x9E"; // UTF-8 bytes for the default title (warning C4566)
 
     bool enable_redirect_craft_override = false;
 
